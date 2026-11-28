@@ -1492,6 +1492,18 @@ html[data-theme="dark"] .prdome .d0 { fill: rgba(255, 255, 255, .12); }
 html[data-theme="dark"] .sx-ic { color: #4a2a6b; }
 .sx-hero .avt.xl { width: 96px; height: 96px; }
 
+.sx-bgs { display: flex; gap: 12px; overflow-x: auto; padding: 6px 8px 12px; margin: 0 -8px; scrollbar-width: none; }
+.sx-bgs::-webkit-scrollbar { display: none; }
+.sx .sx-th { flex: none; width: 74px; padding: 0; background: none; box-shadow: none; border-radius: 0; text-align: center; color: var(--ink2); }
+.sx .sx-th.on { background: none; box-shadow: none; color: #e24d8a; }
+.sx-th .pic { display: block; position: relative; width: 74px; height: 104px; border-radius: 18px; background-color: #fff5fa; box-shadow: 0 4px 10px rgba(160, 60, 140, .18), inset 0 0 0 1px rgba(120, 70, 150, .14); overflow: hidden; transition: .2s; }
+.sx-th .pic::before, .sx-th .pic::after { content: ""; position: absolute; height: 12px; border-radius: 7px; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
+.sx-th .pic::before { inset-inline-start: 8px; top: 26px; width: 34px; }
+.sx-th .pic::after { inset-inline-end: 8px; top: 48px; width: 40px; background: linear-gradient(135deg, #ff9fc4, #e24d8a); }
+.sx-th.on .pic { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #e24d8a, 0 6px 14px rgba(226, 77, 138, .35); transform: translateY(-2px); }
+.sx-th .ck { position: absolute; inset-inline-end: 5px; top: 5px; width: 20px; height: 20px; border-radius: 50%; background: #e24d8a; display: none; place-items: center; z-index: 2; }
+.sx-th.on .ck { display: grid; }
+.sx-th b { display: block; margin-top: 7px; font-size: calc(12.5px * var(--fz, 1)); font-weight: 700; }
 </style>
 </head>
 <body>
@@ -1962,6 +1974,63 @@ window.HF_Q_FR = [
     return svg(`<rect y="120" width="400" height="150" fill="#2b1448" opacity=".0"/>${f}`, "", "xMidYMax slice");
   };
 
+  { // رسمات v97
+  const NA = {};
+const f=n=>n.toFixed(1);
+const spark=(x,y,s,fill,o)=>`<path d="M${f(x)} ${f(y-s)}Q${f(x)} ${f(y)} ${f(x+s)} ${f(y)}Q${f(x)} ${f(y)} ${f(x)} ${f(y+s)}Q${f(x)} ${f(y)} ${f(x-s)} ${f(y)}Q${f(x)} ${f(y)} ${f(x)} ${f(y-s)}Z" fill="${fill}" opacity="${o}"/>`;
+const cloud=(x,y,s,o,fill)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity="${o}"><path d="M-60 0C-62-14-44-20-34-12C-30-28-6-32 4-18C14-30 40-24 40-8C58-10 64 4 52 10C40 14-40 14-60 0Z" fill="${fill||"#fff"}"/></g>`;
+const bird=(x,y,s,c)=>`<path d="M${x-8*s} ${y}Q${x-4*s} ${y-6*s} ${x} ${y}Q${x+4*s} ${y-6*s} ${x+8*s} ${y}" stroke="${c}" stroke-width="${1.6*s}" fill="none" stroke-linecap="round"/>`;
+NA.moon=()=>{const r=rng(5);let st="";
+ for(let i=0;i<44;i++){const x=r()*400,y=r()*170,o=.3+r()*.6;st+=i%5===0?spark(x,y,3+r()*4,"#fff",o):`<circle cx="${f(x)}" cy="${f(y)}" r="${f(.5+r()*1)}" fill="#fff" opacity="${o}"/>`}
+ let cy="";[[250,196],[300,200],[352,194],[70,200],[40,206]].forEach(([x,y],i)=>{const h=30+(i%3)*10;cy+=`<path d="M${x} ${y-h}C${x+5} ${y-h*.5} ${x+7} ${y-4} ${x+6} ${y}L${x-6} ${y}C${x-7} ${y-4} ${x-5} ${y-h*.5} ${x} ${y-h}Z" fill="#8a5bb5" opacity=".85"/>`});
+ return svg(`<rect width="400" height="270" fill="url(#sk)"/>${st}
+ <circle cx="310" cy="64" r="86" fill="url(#gl)"/><circle cx="310" cy="64" r="52" fill="url(#gl2)"/>
+ <g mask="url(#cr)"><circle cx="310" cy="64" r="32" fill="url(#mn)"/></g>
+ <path d="M30 88C70 76 110 90 150 80" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".18" fill="none"/>
+ <path d="M200 116C240 104 290 120 340 108" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".16" fill="none"/>
+ <path d="M-10 196C40 170 100 168 160 186S270 176 330 168S390 170 410 178L410 280L-10 280Z" fill="url(#h1)"/>
+ ${cy}
+ <path d="M-10 224C50 202 120 206 190 220S320 206 410 214L410 280L-10 280Z" fill="url(#h2)"/>
+ <path d="M-10 248C70 234 150 244 230 240S350 232 410 244L410 280L-10 280Z" fill="url(#h3)"/>
+ ${spark(120,226,4,"#ffe9a8",.9)}${spark(300,236,3,"#ffe9a8",.8)}${spark(210,214,3,"#ffe9a8",.7)}`,
+ `<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfa6f5"/><stop offset=".55" stop-color="#eebfe8"/><stop offset="1" stop-color="#ffe6f1"/></linearGradient>
+ <radialGradient id="gl"><stop offset="0" stop-color="#fff0c0" stop-opacity=".55"/><stop offset="1" stop-color="#fff0c0" stop-opacity="0"/></radialGradient>
+ <radialGradient id="gl2"><stop offset="0" stop-color="#fff6d6" stop-opacity=".7"/><stop offset="1" stop-color="#fff6d6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="mn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbe6"/><stop offset="1" stop-color="#ffd98a"/></linearGradient>
+ <mask id="cr"><rect width="400" height="270" fill="#fff"/><circle cx="324" cy="55" r="27" fill="#000"/></mask>
+ <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b58be0"/><stop offset="1" stop-color="#d7b0ee"/></linearGradient>
+ <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9c6fcf"/><stop offset="1" stop-color="#c79be4"/></linearGradient>
+ <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8559bd"/><stop offset="1" stop-color="#b184d6"/></linearGradient>`)};
+NA.us=()=>{
+ const r=rng(3);let sp="";for(let i=0;i<8;i++)sp+=spark(20+r()*360,14+r()*70,2+r()*3,"#fff",.5+r()*.4);
+ const tree=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M-1.5 0L-1 -16L1 -16L1.5 0Z" fill="#7a3b6a"/><ellipse cx="0" cy="-26" rx="12" ry="14" fill="#8a3a66"/><ellipse cx="-7" cy="-20" rx="8" ry="9" fill="#8a3a66"/><ellipse cx="7" cy="-21" rx="8" ry="9" fill="#8a3a66"/></g>`;
+ return svg(`<rect width="400" height="270" fill="url(#sk)"/>${sp}
+ <circle cx="162" cy="96" r="120" fill="url(#gl)"/><circle cx="162" cy="98" r="44" fill="url(#sn)"/>
+ ${cloud(70,52,.9,.75,"#fff1f6")}${cloud(335,40,.8,.65,"#ffe6ef")}${cloud(300,92,.6,.5,"#ffe0ea")}
+ ${bird(120,40,1.1,"#9b4a7c")}${bird(144,52,.8,"#9b4a7c")}${bird(270,30,.9,"#9b4a7c")}
+ <path d="M-10 160C50 142 110 150 170 144S300 132 410 150L410 280L-10 280Z" fill="url(#h1)"/>
+ ${tree(46,154,.9)}${tree(76,158,.6)}
+ <path d="M-10 170C60 156 130 140 200 138S330 150 410 164L410 280L-10 280Z" fill="url(#h2)"/>
+ <g transform="translate(-36 -6) translate(192 150) scale(1.3) translate(-192 -150)">
+  <path d="M138 164C152 152 172 146 196 146C220 146 240 152 252 164Z" fill="#6a2a56"/>
+  <g transform="translate(10 -2)"><path d="M189 164C189 138 196 121 206 118C217 121 224 138 226 152C228 158 234 161 241 164Z" fill="#8c3d6e"/>
+  <circle cx="203" cy="109" r="10.5" fill="#8c3d6e"/>
+  </g><path d="M150 164C150 136 160 116 177 112C194 116 204 136 204 164Z" fill="#5f244f"/>
+  <circle cx="177" cy="98" r="11.5" fill="#5f244f"/>
+  <path d="M190 122C201 120 216 125 227 134C229 138 226 141 222 139C213 134 201 132 190 134Z" fill="#5f244f"/>
+ </g>
+ <path d="M-10 168C60 156 140 160 210 150S350 148 410 162L410 280L-10 280Z" fill="url(#h3)"/>
+ <path d="M236 70c-5-5-7-9-4-11 2-1.500 4 0 4 1.500 0-1.500 2-3 4-1.500 3 2 1 6-4 11z" fill="#fff" opacity=".85"/>
+ <path d="M254 86c-3-3-4-5-2.500-6.500 1-1 2.500 0 2.500 1 0-1 1.500-2 2.500-1 2 1.500.5 3.500-2.500 6.500z" fill="#fff" opacity=".6"/>`,
+ `<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc9e0"/><stop offset=".45" stop-color="#ffb3cf"/><stop offset="1" stop-color="#ffd9c0"/></linearGradient>
+ <radialGradient id="gl"><stop offset="0" stop-color="#ffd3a1" stop-opacity=".85"/><stop offset="1" stop-color="#ffd3a1" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0cc"/><stop offset="1" stop-color="#ffc08a"/></linearGradient>
+ <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeaac8"/><stop offset="1" stop-color="#e08fb6"/></linearGradient>
+ <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e48db3"/><stop offset="1" stop-color="#d27aa6"/></linearGradient>
+ <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9779f"/><stop offset="1" stop-color="#c8678f"/></linearGradient>`)};
+
+  A.moon = NA.moon; A.sunset = NA.us;
+  }
   window.HF_ART = A;
 })();
 
@@ -1999,7 +2068,7 @@ const ue = (s) => "\uE000" + esc(s) + "\uE001"; // contenu de l'utilisateur : ja
 const AR_FONTS = ["Cairo", "Tajawal", "Almarai", "Amiri", "Noto Kufi Arabic", "Noto Naskh Arabic"];
 const FR_FONTS = ["Nunito", "Poppins", "Montserrat", "Quicksand", "Lora", "Playfair Display", "Dancing Script"];
 const FZ_OPTS = [["صغير", 0.9], ["عادي", 1], ["كبير", 1.12], ["كبير جداً", 1.25]];
-const APP_V = "v96";
+const APP_V = "v98";
 const DEF_P = { lang: "ar", theme: "light", dFrom: "20:00", dTo: "07:00", fz: 1, arFont: "Cairo", frFont: "Nunito", pet: true, petCol: "mint", petAcc: "none", petTalk: "normal", petName: "بيمو", chatBg: "rose", pingQ: null, lead: 15, tone: "chime", slen: "short", vol: 0.7, vib: true, n: { tasks: true, comments: true, answers: true, shared: true, capsules: true, profile: true, todo: true, chat: true, prayer: true } };
 let P = JSON.parse(JSON.stringify(DEF_P)), LANG = "ar";
 function mergeP(raw) {
@@ -2902,7 +2971,7 @@ function flameCheck() {
 /* ----- الخلفية ----- */
 const CHAT_BGS = {
   none: "", rose: "radial-gradient(circle at 15% 12%, rgba(255,126,182,.28), transparent 45%), radial-gradient(circle at 85% 78%, rgba(162,63,181,.22), transparent 50%)",
-  hearts: "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><text x='8' y='34' font-size='22' opacity='.16'>💗</text><text x='52' y='74' font-size='18' opacity='.12'>💕</text></svg>\")",
+  hearts: "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><path d='M22 34c-9-6-11-12-6-15 3-2 6 0 6 3 0-3 3-5 6-3 5 3 3 9-6 15z' fill='%23e24d8a' opacity='.2'/><path d='M66 76c-7-5-9-10-5-12 2-1.500 5 0 5 2.500 0-2.500 3-4 5-2.500 4 2 2 7-5 12z' fill='%23e24d8a' opacity='.16'/></svg>\")",
   night: "radial-gradient(circle at 20% 8%, rgba(120,110,255,.30), transparent 45%), radial-gradient(circle at 80% 88%, rgba(40,120,200,.22), transparent 50%)",
   sunset: "linear-gradient(180deg, rgba(255,150,90,.30), rgba(226,77,138,.26) 55%, rgba(110,60,170,.30))",
   mint: "radial-gradient(circle at 80% 10%, rgba(120,220,190,.30), transparent 48%), radial-gradient(circle at 12% 85%, rgba(90,170,230,.22), transparent 50%)"
@@ -3555,7 +3624,7 @@ function notifHTML() {
 }
 
 /* ---------- Feuilles ---------- */
-const SXI = {"look": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"8\" cy=\"10\" r=\"1\"/><circle cx=\"12\" cy=\"7.5\" r=\"1\"/><circle cx=\"16\" cy=\"10\" r=\"1\"/><path d=\"M12 21c-1.5 0-2-1.2-1.2-2.4.8-1.1.2-2.6-1.3-2.6H8\"/></svg>", "notif": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 16V11a6 6 0 0112 0v5l1.5 2h-15z\"/><path d=\"M10 21h4\"/></svg>", "chat": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5h16v11H9l-5 4z\"/></svg>", "sec": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 018 0v3\"/></svg>", "cam": "<svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8h3l2-3h6l2 3h3v11H4z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/></svg>", "edit": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20h4L19 9l-4-4L4 16z\"/></svg>", "mail": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg>", "img": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.5\"/><path d=\"M3 17l5-4 4 3 3-2 6 4\"/></svg>", "play": "<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7 4l13 8-13 8z\"/></svg>"};
+const SXI = {"check": '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l5 5L19 7"/></svg>', "look": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"8\" cy=\"10\" r=\"1\"/><circle cx=\"12\" cy=\"7.5\" r=\"1\"/><circle cx=\"16\" cy=\"10\" r=\"1\"/><path d=\"M12 21c-1.5 0-2-1.2-1.2-2.4.8-1.1.2-2.6-1.3-2.6H8\"/></svg>", "notif": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 16V11a6 6 0 0112 0v5l1.5 2h-15z\"/><path d=\"M10 21h4\"/></svg>", "chat": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5h16v11H9l-5 4z\"/></svg>", "sec": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 018 0v3\"/></svg>", "cam": "<svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8h3l2-3h6l2 3h3v11H4z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/></svg>", "edit": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20h4L19 9l-4-4L4 16z\"/></svg>", "mail": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg>", "img": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.5\"/><path d=\"M3 17l5-4 4 3 3-2 6 4\"/></svg>", "play": "<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7 4l13 8-13 8z\"/></svg>"};
 function sheetHTML() {
   const sh = S.sheet; if (!sh) return "";
   let inner = "";
@@ -3697,7 +3766,7 @@ function sheetHTML() {
       }],
       chat: ["الدردشة", () =>
         `<div class="sx-cprev"><div class="sx-chead"><span class="avt sm ${avCls(other(myWho()))}"></span>${esc(partnerName())}</div><div class="sx-cmsgs" id="sx-cm"><div class="mb o">صباح الخير عمري<small>٠٩:١٢</small></div><div class="mb m">صباح النور، اشتقتلك<small>٠٩:١٣</small></div><div class="mb o">وين بدنا نتعشى الجمعة؟<small>٠٩:١٥</small></div></div><div class="sx-cin"><span>اكتب رسالة…</span></div></div>` +
-        `<div class="sx-cap">خلفية الدردشة</div><div class="sx-bgs">${[["none", "بدون"], ["rose", "وردي"], ["hearts", "قلوب"], ["sunset", "غروب"], ["night", "ليل"], ["mint", "نعناع"]].concat(hasPhoto ? [["photo", "صورتي"]] : []).map(([v, l]) => opt("chatBg", v, l, P.chatBg === v, "sx-bg sx-bg-" + v)).join("")}</div>` +
+        `<div class="sx-cap">خلفية الدردشة</div><div class="sx-bgs">${[["none", "بدون"], ["rose", "وردي"], ["hearts", "قلوب"], ["sunset", "غروب"], ["night", "ليل"], ["mint", "نعناع"]].concat(hasPhoto ? [["photo", "صورتي"]] : []).map(([v, l]) => `<button class="opt sx-th ${P.chatBg === v ? "on" : ""}" data-act="pref" data-k="chatBg" data-v="${v}"><span class="pic" data-bgk="${v}"><span class="ck">${SXI.check}</span></span><b>${l}</b></button>`).join("")}</div>` +
         grp("", `<label class="sx-row"><span class="sx-ic" style="background:#d7ebff">${SXI.img}</span><span class="tx"><b>اختيار صورة من جهازك</b></span><input id="cbg-file" type="file" accept="image/*" hidden></label>` + (hasPhoto ? `<button class="sx-row" data-act="cbg-clear"><span class="tx"><b style="color:#d23a5a">حذف الصورة</b></span></button>` : ""))],
       bimo: [pname, () =>
         `<div class="sx-stage"><div class="sx-say">أهلاً! أنا ${pname}</div>${bmSpan("big")}<div class="sx-nmtag">${pname}</div></div>` +
@@ -4439,6 +4508,11 @@ function sxBimo() {
   document.querySelectorAll(".bm[data-bm]").forEach((el) => { el.style.setProperty("--pc1", c[0]); el.style.setProperty("--pc2", c[1]); el.style.setProperty("--pcd", c[2]); el.dataset.acc = P.petAcc || "none"; });
 }
 function sxPaint() {
+  document.querySelectorAll(".sx-th .pic[data-bgk]").forEach((pc) => {
+    const k = pc.dataset.bgk; let bg = "";
+    if (k === "photo") { const u = loadJSON(chatPhotoKey(), ""); if (u) bg = `url("${u}")`; } else bg = CHAT_BGS[k] || "";
+    pc.style.backgroundImage = bg; pc.style.backgroundColor = k === "night" ? "#2a1d4d" : "#fff5fa"; pc.style.backgroundSize = k === "hearts" ? "60px 60px" : k === "photo" ? "cover" : "auto";
+  });
   const el = document.getElementById("sx-cm"); if (!el) return;
   let bg = "";
   if (P.chatBg === "photo") { const u = loadJSON(chatPhotoKey(), ""); if (u) bg = `linear-gradient(rgba(10,6,20,.28), rgba(10,6,20,.28)), url("${u}")`; }
