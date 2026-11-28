@@ -1414,6 +1414,84 @@ html[data-theme="dark"] .prdome .d0 { fill: rgba(255, 255, 255, .12); }
 .srow .stx b { font-size: calc(15.5px * var(--fz, 1)); }
 .srow .stx small { color: var(--ink2); font-size: calc(12px * var(--fz, 1)); }
 .srow .sch { transform: scaleX(-1); opacity: .5; display: flex; }
+
+.sx h3 { text-align: center; margin: 4px 0 14px; font-size: calc(20px * var(--fz, 1)); }
+.sx-hero { text-align: center; padding: 2px 0 14px; }
+.sx-hero .avpick { display: inline-block; position: relative; }
+.sx-hero .cam { width: 32px; height: 32px; display: grid; place-items: center; color: #fff; }
+.sx-nm { font-size: calc(21px * var(--fz, 1)); font-weight: 800; margin-top: 8px; }
+.sx-edit { display: inline-flex; align-items: center; gap: 6px; color: var(--ink2); font-size: calc(13px * var(--fz, 1)); margin-top: 2px; }
+.sx-nmbox { display: none; gap: 8px; margin: 10px auto 0; max-width: 300px; }
+.sx-nmbox.on { display: flex; }
+.sx-nmbox input { flex: 1; min-width: 0; }
+.sx-nmbox .btn { width: auto; padding: 0 18px; height: 44px; }
+.sx-cap { margin: 18px 8px 7px; font-size: calc(12px * var(--fz, 1)); font-weight: 800; color: var(--ink2); letter-spacing: .3px; }
+.sx-grp { background: var(--card2, rgba(226, 77, 138, .06)); border-radius: 22px; overflow: hidden; margin-bottom: 4px; }
+.sx-row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; min-height: 54px; width: 100%; text-align: start; color: var(--ink); }
+.sx-row + .sx-row, .sx-grp > * + .sx-row, .sx-grp > .sx-full + * { border-top: 1px solid var(--line); }
+.sx-ic { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; flex: none; color: #4a2a6b; }
+.sx-row .tx { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sx-row .tx b { font-size: calc(15px * var(--fz, 1)); font-weight: 700; }
+.sx-row .tx small { font-size: calc(12px * var(--fz, 1)); color: var(--ink2); margin-top: 1px; }
+.sx-ch { transform: scaleX(-1); opacity: .5; display: flex; }
+.sx-full { padding: 12px 14px; }
+.sx-grp > .sx-full + .sx-full { border-top: 1px solid var(--line); }
+.sx-lab { font-size: calc(14px * var(--fz, 1)); font-weight: 700; margin-bottom: 9px; }
+.sx .danger { margin-top: 18px; }
+.sx-hint { font-size: calc(12px * var(--fz, 1)); color: var(--ink2); padding: 8px 10px 0; line-height: 1.7; }
+.sx-seg { display: flex; background: rgba(138, 104, 168, .14); border-radius: 13px; padding: 3px; gap: 2px; }
+.sx .sx-seg .opt { flex: 1; padding: 7px 6px; border-radius: 10px; font-size: calc(13px * var(--fz, 1)); font-weight: 700; color: var(--ink2); background: none; box-shadow: none; white-space: nowrap; }
+.sx .sx-seg .opt.on { background: #fff; color: #e24d8a; box-shadow: 0 2px 6px rgba(0, 0, 0, .14); }
+.sx-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sx .sx-ft { border-radius: 16px; padding: 10px 6px; text-align: center; background: var(--card2, rgba(138, 104, 168, .08)); box-shadow: inset 0 0 0 2px transparent; color: var(--ink); }
+.sx .sx-ft.on { background: #fff; color: #4b1d3f; box-shadow: inset 0 0 0 2px #e24d8a; }
+.sx-ft b { display: block; font-size: calc(19px * var(--fz, 1)); }
+.sx-ft small { font-size: 11px; color: #8a68a8; }
+.sx-grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.sx .sx-tn { border-radius: 14px; padding: 9px 4px; font-size: calc(12.5px * var(--fz, 1)); text-align: center; }
+.sx-status { display: flex; gap: 12px; align-items: center; padding: 14px; border-radius: 22px; background: linear-gradient(135deg, #ff9fc4, #e24d8a); color: #fff; box-shadow: 0 10px 22px rgba(226, 77, 138, .35); }
+.sx-status .big { width: 44px; height: 44px; border-radius: 14px; background: rgba(255, 255, 255, .25); display: grid; place-items: center; flex: none; }
+.sx-status .stt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sx-status small { opacity: .92; font-size: calc(12px * var(--fz, 1)); line-height: 1.5; }
+.sx-status button { background: #fff; color: #c63d7d; border-radius: 12px; padding: 8px 12px; font-size: calc(12.5px * var(--fz, 1)); font-weight: 800; flex: none; }
+.sx-play { width: 34px; height: 34px; border-radius: 50%; background: rgba(226, 77, 138, .12); color: #e24d8a; display: grid; place-items: center; flex: none; }
+.sx-sws { display: flex; gap: 14px; justify-content: center; padding: 14px 0; }
+.sx .sx-sw { width: 44px; height: 44px; border-radius: 50%; padding: 0; box-shadow: inset 0 0 0 3px #fff; }
+.sx .sx-sw.on { box-shadow: inset 0 0 0 3px #fff, 0 0 0 3px #e24d8a; background-blend-mode: normal; }
+.sx-stage { border-radius: 24px; padding: 20px 0 14px; display: flex; flex-direction: column; align-items: center; background: radial-gradient(circle at 50% 30%, #fff, #f6e6ff 70%); color: #4b1d3f; margin-bottom: 12px; }
+.sx-say { background: #fff; border-radius: 16px; padding: 6px 14px; font-size: calc(13px * var(--fz, 1)); font-weight: 700; margin-bottom: 12px; box-shadow: 0 3px 8px rgba(0, 0, 0, .1); }
+.sx-nmtag { margin-top: 8px; font-weight: 800; }
+.bm { display: inline-block; --pc1: #8fe3cf; --pc2: #4fb8a6; --pcd: #2f8f80; }
+.bm svg { display: block; overflow: visible; width: 100%; height: 100%; }
+.bm.big { width: 100px; height: 104px; filter: drop-shadow(0 8px 10px rgba(60, 20, 90, .3)); animation: sxfl 3.2s ease-in-out infinite; }
+.bm.mini { width: 28px; height: 29px; }
+@keyframes sxfl { 50% { transform: translateY(-6px); } }
+.bm .acc { display: none; }
+.bm[data-acc="bow"] .a-bow, .bm[data-acc="crown"] .a-crown, .bm[data-acc="glasses"] .a-glasses, .bm[data-acc="hat"] .a-hat { display: inline; }
+.bm [class^="f-"] { display: none; }
+.bm .face g.f-happy { display: inline; }
+.sx-cprev { border-radius: 24px; overflow: hidden; background: var(--card); box-shadow: 0 6px 16px rgba(160, 60, 140, .15); }
+.sx-chead { display: flex; align-items: center; gap: 8px; padding: 10px 14px; font-weight: 800; font-size: calc(14px * var(--fz, 1)); }
+.sx-cmsgs { padding: 14px 12px; display: flex; flex-direction: column; gap: 8px; min-height: 210px; background-color: rgba(255, 245, 250, .6); }
+.sx-cmsgs .mb { max-width: 78%; padding: 8px 12px; border-radius: 16px; font-size: calc(14px * var(--fz, 1)); line-height: 1.6; color: #4b1d3f; }
+.sx-cmsgs .mb.o { align-self: flex-start; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .1); border-end-start-radius: 4px; }
+.sx-cmsgs .mb.m { align-self: flex-end; background: linear-gradient(135deg, #ff9fc4, #e24d8a); color: #fff; border-end-end-radius: 4px; }
+.sx-cmsgs small { display: block; font-size: 10.5px; opacity: .65; margin-top: 2px; }
+.sx-cin { display: flex; padding: 10px; }
+.sx-cin span { flex: 1; border-radius: 99px; background: rgba(138, 104, 168, .12); padding: 8px 14px; color: var(--ink2); font-size: calc(13px * var(--fz, 1)); }
+.sx-bgs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+.sx .sx-bg { aspect-ratio: 1/1.05; border-radius: 16px; display: flex; align-items: flex-end; justify-content: center; padding: 6px; font-size: calc(12px * var(--fz, 1)); font-weight: 800; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .4); box-shadow: none; }
+.sx .sx-bg.on { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #e24d8a; }
+.sx .sx-bg-none { background: #f3e9f0; color: #8f72ad !important; text-shadow: none !important; }
+.sx .sx-bg-rose { background: linear-gradient(135deg, #ffc9de, #ff9fc4); }
+.sx .sx-bg-hearts { background: linear-gradient(135deg, #ffb3d1, #e24d8a); }
+.sx .sx-bg-sunset { background: linear-gradient(180deg, #ffb86b, #e24d8a, #5b3a8f); }
+.sx .sx-bg-night { background: linear-gradient(180deg, #2b1d4d, #0f0a24); }
+.sx .sx-bg-mint { background: linear-gradient(135deg, #bff3e6, #7fd8c4); }
+.sx .sx-bg-photo { background: #888; }
+html[data-theme="dark"] .sx-ic { color: #4a2a6b; }
+.sx-hero .avt.xl { width: 96px; height: 96px; }
+
 </style>
 </head>
 <body>
@@ -1921,7 +1999,7 @@ const ue = (s) => "\uE000" + esc(s) + "\uE001"; // contenu de l'utilisateur : ja
 const AR_FONTS = ["Cairo", "Tajawal", "Almarai", "Amiri", "Noto Kufi Arabic", "Noto Naskh Arabic"];
 const FR_FONTS = ["Nunito", "Poppins", "Montserrat", "Quicksand", "Lora", "Playfair Display", "Dancing Script"];
 const FZ_OPTS = [["صغير", 0.9], ["عادي", 1], ["كبير", 1.12], ["كبير جداً", 1.25]];
-const APP_V = "v95";
+const APP_V = "v96";
 const DEF_P = { lang: "ar", theme: "light", dFrom: "20:00", dTo: "07:00", fz: 1, arFont: "Cairo", frFont: "Nunito", pet: true, petCol: "mint", petAcc: "none", petTalk: "normal", petName: "بيمو", chatBg: "rose", pingQ: null, lead: 15, tone: "chime", slen: "short", vol: 0.7, vib: true, n: { tasks: true, comments: true, answers: true, shared: true, capsules: true, profile: true, todo: true, chat: true, prayer: true } };
 let P = JSON.parse(JSON.stringify(DEF_P)), LANG = "ar";
 function mergeP(raw) {
@@ -2481,7 +2559,7 @@ const Pet = (() => {
     else act("dance", 1600);
   }
   function celebrate(t) { if (hidden) return; wake(); act("dance", 1600); face("love", 3000); const [x, y] = center(); burst(x, y, 16, ["🔥", "🎉", "💕", "✨"]); say(t, 4200); }
-  return { sync, burst, cheer, react, capCheck, look, allDone, added, celebrate };
+  return { sync, burst, cheer, react, capCheck, look, allDone, added, celebrate, cols: (k) => COLS[k] || COLS.mint, svg: (sfx) => SVG.replace(/pxb|pxs|pxh/g, (m) => m + sfx) };
 })();
 
 /* =====================================================
@@ -2961,6 +3039,7 @@ function render(fresh) {
   }
   if (hadOv && !hadOv.classList.contains("out")) ghost = hadOv.cloneNode(true);
   root.innerHTML = fin(html);
+  try { sxPaint(); } catch {}
   if (snap) smoothAnims(snap, hadOv0 || S.stage === "gate");
   const newOv = root.querySelector(".ov");
   if (ghost && !newOv) { ghost.classList.add("out"); root.appendChild(ghost); const rm = () => ghost.remove(); ghost.addEventListener("animationend", rm); setTimeout(rm, 400); }
@@ -3476,6 +3555,7 @@ function notifHTML() {
 }
 
 /* ---------- Feuilles ---------- */
+const SXI = {"look": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"8\" cy=\"10\" r=\"1\"/><circle cx=\"12\" cy=\"7.5\" r=\"1\"/><circle cx=\"16\" cy=\"10\" r=\"1\"/><path d=\"M12 21c-1.5 0-2-1.2-1.2-2.4.8-1.1.2-2.6-1.3-2.6H8\"/></svg>", "notif": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 16V11a6 6 0 0112 0v5l1.5 2h-15z\"/><path d=\"M10 21h4\"/></svg>", "chat": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5h16v11H9l-5 4z\"/></svg>", "sec": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 018 0v3\"/></svg>", "cam": "<svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8h3l2-3h6l2 3h3v11H4z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/></svg>", "edit": "<svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20h4L19 9l-4-4L4 16z\"/></svg>", "mail": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg>", "img": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.5\"/><path d=\"M3 17l5-4 4 3 3-2 6 4\"/></svg>", "play": "<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7 4l13 8-13 8z\"/></svg>"};
 function sheetHTML() {
   const sh = S.sheet; if (!sh) return "";
   let inner = "";
@@ -3584,82 +3664,64 @@ function sheetHTML() {
       <button class="btn" data-act="crop-save">حفظ</button><button class="btn light" data-act="crop-cancel">إلغاء</button>`;
   } else if (sh.type === "settings") {
     const perm = "Notification" in window ? Notification.permission : "unsupported";
-    const chip = (k, v, label, on, style) => `<button class="opt ${on ? "on" : ""}" data-act="pref" data-k="${k}" data-v="${v}"${style ? ` style="${style}"` : ""}>${label}</button>`;
-    const tg = (act, k, label, on) => `<button class="trw" data-act="${act}" data-k="${k}"><span>${label}</span><i class="sw ${on ? "on" : ""}"></i></button>`;
-    const nmv = S.names[myWho()] || "";
     const pg = sh.page;
-    const PG = {
-      look: ["🎨", "المظهر والخطوط", `      <div class="opts">${chip("theme", "light", "فاتح", P.theme === "light")}${chip("theme", "white", "أبيض", P.theme === "white")}${chip("theme", "dark", "داكن", P.theme === "dark")}${chip("theme", "auto", "تلقائي", P.theme === "auto")}</div>
-      ${P.theme === "auto" ? `<div class="timerow"><label><span>يبدأ الداكن</span><input data-keep="s-dfrom" id="s-dfrom" type="time" value="${esc(P.dFrom)}"></label><label><span>ينتهي الداكن</span><input data-keep="s-dto" id="s-dto" type="time" value="${esc(P.dTo)}"></label></div><div class="muted small" style="margin:6px 2px 0">داكن بالليل وفاتح بالنهار حسب الوقت.</div>` : ""}
-      <div class="sgrp">حجم الخط</div>
-      <div class="opts">${FZ_OPTS.map(([l, v]) => chip("fz", v, l, P.fz === v)).join("")}</div>
-
-      <div class="sgrp">اللغة</div>
-      <div class="opts">${chip("lang", "ar", "العربية", P.lang === "ar")}${chip("lang", "fr", "Français", P.lang === "fr")}</div>
-      <div class="sgrp">الخط العربي</div>
-      <div class="opts">${AR_FONTS.map((f) => chip("arFont", f, `<span class="pv">أبجد</span> ${f}`, P.arFont === f, `font-family:'${f}',sans-serif`)).join("")}</div>
-      <div class="sgrp">الخط الفرنسي</div>
-      <div class="opts">${FR_FONTS.map((f) => chip("frFont", f, f, P.frFont === f, `font-family:'${f}',serif`)).join("")}</div>
-
-`],
-      notif: ["🔔", "الإشعارات", `      <div class="notrow"><span>إشعارات الهاتف</span>${perm === "denied" ? `<b class="nok">مقفلة من إعدادات الجهاز</b>` : perm === "unsupported" ? `<b class="nok">غير مدعومة هون</b>` : pushOn() ? `<b class="okk">مفعّلة ✓</b>` : `<button class="btn light sm" data-act="enable-notif">${ic("bell", 16)} فعّلها</button>`}</div>
-      ${pushOn() ? `<div class="notrow"><button class="btn light sm" data-act="test-push">جرّب إشعار</button><button class="btn light sm" data-act="test-open">جرّب فتح الكبسولات من إشعار</button><button class="btn light sm" data-act="disable-push">إيقاف</button></div>` : `<div class="muted small" style="margin:4px 2px 8px">${isIOS() && !isStandalone() ? "بالآيفون: افتح التطبيق من Safari ← مشاركة ← «إضافة إلى الشاشة الرئيسية»، وبعدين فعّلها من داخل التطبيق." : "بتوصلك إشعارات حتى لو التطبيق مسكّر."}</div>`}
-      <div class="notrow"><button class="btn light sm" data-act="test-partner">${ic("bell", 16)} ابعت إشعار تجريبي لشريكي</button></div>
-      ${tg("pref-n", "chat", "رسائل الدردشة", P.n.chat)}${tg("pref-n", "profile", "تغيير الصورة أو الاسم", P.n.profile)}${tg("pref-n", "capsules", "كبسولة جديدة إلك", P.n.capsules)}${tg("pref-n", "todo", "شي جديد بقائمة شريكي", P.n.todo)}${tg("pref-n", "shared", "مهام مشتركة جديدة", P.n.shared)}${tg("pref-n", "comments", "تعليقات جديدة", P.n.comments)}${tg("pref-n", "answers", "جواب سؤال اليوم", P.n.answers)}${tg("pref-n", "tasks", "تذكير بمواعيد المهام", P.n.tasks)}${tg("pref-n", "prayer", "تذكير الصلاة", P.n.prayer)}
-      <div class="sgrp small2">التذكير قبل الموعد بـ</div>
-      <div class="opts">${[5, 15, 30, 60].map((m) => chip("lead", m, m + " د", P.lead === m)).join("")}</div>
-      <div class="sgrp small2">النغمة</div>
-      <div class="opts">${TONES.map(([k, l]) => chip("tone", k, l, P.tone === k)).join("")}</div>
-      <div class="sgrp small2">المدة</div>
-      <div class="opts">${chip("slen", "short", "قصيرة", P.slen === "short")}${chip("slen", "long", "طويلة", P.slen === "long")}</div>
-      <div class="sgrp small2">الصوت</div>
-      <div class="opts">${[["هادي", 0.35], ["عادي", 0.7], ["عالي", 1]].map(([l, v]) => chip("vol", v, l, P.vol === v)).join("")}</div>
-      ${tg("pref-vib", "vib", "اهتزاز", P.vib)}
-      <div class="notrow"><button class="btn light sm" data-act="test-sound">▶ جرّب النغمة</button></div>
-      <div class="muted small" style="margin:6px 2px 0">النغمة بتشتغل لما التطبيق مفتوح. لما يكون مسكّر، صوت الإشعار بيحدده الهاتف نفسه، أما الاهتزاز والمدة فمن هون.</div>
-
-`],
-      bimo: ["🤖", esc(P.petName || "بيمو"), `      ${tg("pref-pet", "pet", "إظهار " + esc(P.petName || "بيمو"), P.pet)}
-      <div class="sgrp small2">اللون</div>
-      <div class="opts">${[["mint", "تركوازي"], ["blue", "أزرق"], ["purple", "بنفسجي"], ["pink", "وردي"]].map(([v, l]) => chip("petCol", v, l, P.petCol === v)).join("")}</div>
-      <div class="sgrp small2">إكسسوار</div>
-      <div class="opts">${[["none", "بدون"], ["bow", "فيونكة"], ["crown", "تاج"], ["glasses", "نظارة"], ["hat", "قبعة"]].map(([v, l]) => chip("petAcc", v, l, P.petAcc === v)).join("")}</div>
-      <div class="sgrp small2">كثرة الحكي</div>
-      <div class="opts">${[["many", "كتير"], ["normal", "عادي"], ["few", "قليل"], ["mute", "ساكت"]].map(([v, l]) => chip("petTalk", v, l, P.petTalk === v)).join("")}</div>
-      <div class="sgrp small2">الاسم</div>
-      <div class="namerow"><input data-keep="pet-nm" id="pet-nm" type="text" maxlength="12" value="${esc(P.petName || "بيمو")}"><button class="btn" data-act="pet-name">حفظ</button></div>
-
-`],
-      chat: ["💬", "الدردشة", `      <div class="opts">${[["none", "بدون"], ["rose", "وردي"], ["hearts", "قلوب"], ["sunset", "غروب"], ["night", "ليل"], ["mint", "نعناع"]].concat(loadJSON(chatPhotoKey(), "") ? [["photo", "صورتي"]] : []).map(([v, l]) => chip("chatBg", v, l, P.chatBg === v)).join("")}</div>
-      <div class="cbgrow"><label class="btn light sm">${ic("camera", 16)} اختيار صورة<input id="cbg-file" type="file" accept="image/*" hidden></label>${loadJSON(chatPhotoKey(), "") ? `<button class="btn light sm" data-act="cbg-clear">حذف الصورة</button>` : ""}</div>
-
-`],
-      sec: ["🔒", "الأمان", `      <div class="lbl">تغيير الكود</div>
-      <div class="ink-input">
-        <input data-keep="s-c1" id="s-c1" class="code-input" type="tel" inputmode="numeric" maxlength="${N}" placeholder="الكود الجديد" autocomplete="off">
-        <input data-keep="s-c2" id="s-c2" class="code-input" type="tel" inputmode="numeric" maxlength="${N}" placeholder="أعد كتابته" autocomplete="off">
-      </div>
-      <button class="btn" data-act="code-save">حفظ الكود</button>
-`],
-    };
+    const opt = (k, v, label, on, cls) => `<button class="opt ${cls || ""} ${on ? "on" : ""}" data-act="pref" data-k="${k}" data-v="${v}">${label}</button>`;
+    const seg = (k, arr, cur) => `<div class="sx-seg">${arr.map(([l, v]) => opt(k, v, l, cur === v)).join("")}</div>`;
+    const trow = (act, k, label, on, small) => `<button class="sx-row" data-act="${act}" data-k="${k}"><span class="tx"><b>${label}</b>${small ? `<small>${small}</small>` : ""}</span><i class="sw ${on ? "on" : ""}"></i></button>`;
+    const grp = (cap, inner2) => `${cap ? `<div class="sx-cap">${cap}</div>` : ""}<div class="sx-grp">${inner2}</div>`;
+    const full = (lab, inner2) => `<div class="sx-full">${lab ? `<div class="sx-lab">${lab}</div>` : ""}${inner2}</div>`;
+    const nmv = S.names[myWho()] || "";
+    const pname = esc(P.petName || "بيمو");
+    const hasPhoto = !!loadJSON(chatPhotoKey(), "");
+    const bmCols = Pet.cols(P.petCol);
+    const bmSpan = (cls) => `<span class="bm ${cls || ""}" data-bm data-acc="${esc(P.petAcc || "none")}" style="--pc1:${bmCols[0]};--pc2:${bmCols[1]};--pcd:${bmCols[2]}">${Pet.svg(cls || "x")}</span>`;
     const thN = { light: "فاتح", white: "أبيض", dark: "داكن", auto: "تلقائي" }[P.theme] || "";
-    const sub = { look: thN + " · " + (LANG === "fr" ? "Français" : "العربية"), notif: pushOn() ? "مفعّلة ✓" : "مقفلة", bimo: P.pet ? "ظاهر" : "مخفي", chat: "الخلفية", sec: "الكود وتسجيل الخروج" };
-    const colr = { look: "#b57cf0", notif: "#ff8fb8", bimo: "#5fd0c0", chat: "#7ab8f0", sec: "#ffb86b" };
-    if (pg && PG[pg]) {
-      inner = `<h3>${PG[pg][0]} ${PG[pg][1]}</h3>${PG[pg][2]}`;
+    const PAGES = {
+      look: ["المظهر", () =>
+        grp("الثيم", full("", seg("theme", [["فاتح", "light"], ["أبيض", "white"], ["داكن", "dark"], ["تلقائي", "auto"]], P.theme))) +
+        (P.theme === "auto" ? `<div class="sx-grp" style="margin-top:8px"><div class="sx-full"><div class="timerow"><label><span>يبدأ الداكن</span><input data-keep="s-dfrom" id="s-dfrom" type="time" value="${esc(P.dFrom)}"></label><label><span>ينتهي الداكن</span><input data-keep="s-dto" id="s-dto" type="time" value="${esc(P.dTo)}"></label></div></div></div>` : "") +
+        grp("حجم الخط", full("", seg("fz", FZ_OPTS, P.fz))) +
+        grp("اللغة", full("", seg("lang", [["العربية", "ar"], ["Français", "fr"]], P.lang))) +
+        `<div class="sx-cap">الخط العربي</div><div class="sx-grid">${AR_FONTS.map((f) => `<button class="opt sx-ft ${P.arFont === f ? "on" : ""}" data-act="pref" data-k="arFont" data-v="${f}" style="font-family:'${f}',sans-serif"><b>أبجد</b><small>${f}</small></button>`).join("")}</div>` +
+        `<div class="sx-cap">الخط الفرنسي</div><div class="sx-grid">${FR_FONTS.map((f) => `<button class="opt sx-ft ${P.frFont === f ? "on" : ""}" data-act="pref" data-k="frFont" data-v="${f}" style="font-family:'${f}',serif"><b>Bonjour</b><small>${f}</small></button>`).join("")}</div>`],
+      notif: ["الإشعارات", () => {
+        const on = pushOn();
+        const status = `<div class="sx-status"><span class="big">${SXI.notif}</span><span class="stt"><b>${perm === "denied" ? "مقفلة من إعدادات الجهاز" : perm === "unsupported" ? "غير مدعومة هون" : on ? "إشعارات الهاتف مفعّلة" : "إشعارات الهاتف مطفية"}</b><small>${on ? "بتوصلك حتى لو التطبيق مسكّر" : isIOS() && !isStandalone() ? "بالآيفون: افتح التطبيق من Safari ← مشاركة ← «إضافة إلى الشاشة الرئيسية»، وبعدين فعّلها من داخل التطبيق." : "فعّلها لتوصلك الإشعارات"}</small></span>${perm === "denied" || perm === "unsupported" ? "" : on ? `<button data-act="test-push">جرّب</button>` : `<button data-act="enable-notif">فعّلها</button>`}</div>`;
+        return status +
+          grp("شو بدك توصلك؟", trow("pref-n", "chat", "رسائل الدردشة", P.n.chat) + trow("pref-n", "answers", "جواب سؤال اليوم", P.n.answers) + trow("pref-n", "capsules", "كبسولة جديدة إلك", P.n.capsules) + trow("pref-n", "profile", "تغيير الصورة أو الاسم", P.n.profile)) +
+          grp("المهام", trow("pref-n", "todo", "شي جديد بقائمة شريكي", P.n.todo) + trow("pref-n", "shared", "مهام مشتركة جديدة", P.n.shared) + trow("pref-n", "comments", "تعليقات جديدة", P.n.comments) + trow("pref-n", "tasks", "تذكير بمواعيد المهام", P.n.tasks) + full("التذكير قبل الموعد بـ", seg("lead", [["٥ د", 5], ["١٥ د", 15], ["٣٠ د", 30], ["ساعة", 60]], P.lead))) +
+          grp("الصلاة", trow("pref-n", "prayer", "تذكير الصلاة", P.n.prayer, "قبل الأذان بـ٥ دقايق وعند الأذان")) +
+          grp("النغمة والصوت", full("النغمة", `<div class="sx-grid3">${TONES.map(([k, l]) => opt("tone", k, l, P.tone === k, "sx-tn")).join("")}</div>`) + full("الصوت", seg("vol", [["هادي", 0.35], ["عادي", 0.7], ["عالي", 1]], P.vol)) + full("المدة", seg("slen", [["قصيرة", "short"], ["طويلة", "long"]], P.slen)) + trow("pref-vib", "vib", "اهتزاز", P.vib) + `<button class="sx-row" data-act="test-sound"><span class="tx"><b>جرّب النغمة</b></span><span class="sx-play">${SXI.play}</span></button>`) +
+          `<div class="sx-hint">النغمة بتشتغل لما التطبيق مفتوح. لما يكون مسكّر، صوت الإشعار بيحدده الهاتف نفسه.</div>` +
+          grp("تجربة", `<button class="sx-row" data-act="test-partner"><span class="sx-ic" style="background:#ffdcea">${SXI.mail}</span><span class="tx"><b>ابعت إشعار تجريبي لشريكي</b></span></button>` + (on ? `<button class="sx-row" data-act="disable-push"><span class="tx"><b style="color:#d23a5a">إيقاف إشعارات الهاتف</b></span></button>` : ""));
+      }],
+      chat: ["الدردشة", () =>
+        `<div class="sx-cprev"><div class="sx-chead"><span class="avt sm ${avCls(other(myWho()))}"></span>${esc(partnerName())}</div><div class="sx-cmsgs" id="sx-cm"><div class="mb o">صباح الخير عمري<small>٠٩:١٢</small></div><div class="mb m">صباح النور، اشتقتلك<small>٠٩:١٣</small></div><div class="mb o">وين بدنا نتعشى الجمعة؟<small>٠٩:١٥</small></div></div><div class="sx-cin"><span>اكتب رسالة…</span></div></div>` +
+        `<div class="sx-cap">خلفية الدردشة</div><div class="sx-bgs">${[["none", "بدون"], ["rose", "وردي"], ["hearts", "قلوب"], ["sunset", "غروب"], ["night", "ليل"], ["mint", "نعناع"]].concat(hasPhoto ? [["photo", "صورتي"]] : []).map(([v, l]) => opt("chatBg", v, l, P.chatBg === v, "sx-bg sx-bg-" + v)).join("")}</div>` +
+        grp("", `<label class="sx-row"><span class="sx-ic" style="background:#d7ebff">${SXI.img}</span><span class="tx"><b>اختيار صورة من جهازك</b></span><input id="cbg-file" type="file" accept="image/*" hidden></label>` + (hasPhoto ? `<button class="sx-row" data-act="cbg-clear"><span class="tx"><b style="color:#d23a5a">حذف الصورة</b></span></button>` : ""))],
+      bimo: [pname, () =>
+        `<div class="sx-stage"><div class="sx-say">أهلاً! أنا ${pname}</div>${bmSpan("big")}<div class="sx-nmtag">${pname}</div></div>` +
+        grp("", trow("pref-pet", "pet", "إظهار " + pname, P.pet)) +
+        `<div class="sx-cap">اللون</div><div class="sx-grp"><div class="sx-sws">${[["mint", "#6fdcc8"], ["blue", "#6fb3f0"], ["purple", "#b57cf0"], ["pink", "#ff8fb8"]].map(([v, c]) => `<button class="opt sx-sw ${P.petCol === v ? "on" : ""}" data-act="pref" data-k="petCol" data-v="${v}" style="background:${c}" aria-label="${v}"></button>`).join("")}</div></div>` +
+        grp("الإكسسوار", full("", seg("petAcc", [["بدون", "none"], ["فيونكة", "bow"], ["تاج", "crown"], ["نظارة", "glasses"], ["قبعة", "hat"]], P.petAcc))) +
+        grp("كثرة الحكي", full("", seg("petTalk", [["كتير", "many"], ["عادي", "normal"], ["قليل", "few"], ["ساكت", "mute"]], P.petTalk))) +
+        `<div class="sx-cap">الاسم</div><div class="sx-grp"><div class="sx-full"><div class="namerow"><input data-keep="pet-nm" id="pet-nm" type="text" maxlength="12" value="${esc(P.petName || "بيمو")}"><button class="btn" data-act="pet-name">حفظ</button></div></div></div>`],
+      sec: ["الأمان", () =>
+        `<div class="sx-cap">تغيير الكود</div><div class="sx-grp"><div class="sx-full"><div class="ink-input"><input data-keep="s-c1" id="s-c1" class="code-input" type="tel" inputmode="numeric" maxlength="${N}" placeholder="الكود الجديد" autocomplete="off"><input data-keep="s-c2" id="s-c2" class="code-input" type="tel" inputmode="numeric" maxlength="${N}" placeholder="أعد كتابته" autocomplete="off"></div><button class="btn" data-act="code-save" style="margin-top:8px">حفظ الكود</button></div></div>` +
+        `<button class="btn danger" data-act="lock">${ic("lock", 18)} تسجيل الخروج</button>`],
+    };
+    const ROWS = [["look", SXI.look, "#ecdcff", "المظهر", thN + " · " + (LANG === "fr" ? "Français" : "العربية")], ["notif", SXI.notif, "#ffdcea", "الإشعارات", pushOn() ? "مفعّلة" : "مطفية"], ["chat", SXI.chat, "#d7ebff", "الدردشة", "الخلفية"], ["bimo", null, "#d3f4ee", pname, "اللون · الإكسسوار · الحكي"], ["sec", SXI.sec, "#ffe9cc", "الأمان", "تغيير الكود"]];
+    if (pg && PAGES[pg]) {
+      inner = `<div class="sx"><h3>${PAGES[pg][0]}</h3>${PAGES[pg][1]()}</div>`;
     } else {
-      inner = `<h3>الإعدادات</h3>
-      <div class="avset"><label class="avpick" aria-label="صورتي"><span class="avt xl ${avCls(myWho())}"></span><span class="cam">${ic("camera", 18)}</span><input id="s-avatar" type="file" accept="image/*" hidden></label><div><b style="font-size:calc(18px * var(--fz,1))">${esc(myName())}</b><div class="muted small">اضغط على الدائرة لتغيّر صورتك</div></div></div>
-
-
-      <div class="sgrp">اسمي</div>
-      <div class="namerow"><input data-keep="s-name" id="s-name" type="text" maxlength="30" value="${esc(nmv)}" placeholder="${esc(LANG === "fr" ? FR_NAMES[myWho()] : WHO[myWho()].name)}"><button class="btn" data-act="name-save">حفظ</button></div>
-
-
-      <div class="slist">${Object.keys(PG).map((k) => `<button class="srow" data-act="set-page" data-v="${k}"><span class="sic" style="background:${colr[k]}">${PG[k][0]}</span><span class="stx"><b>${PG[k][1]}</b><small>${sub[k]}</small></span><span class="sch">${ic("chev", 18)}</span></button>`).join("")}</div>
+      inner = `<div class="sx"><h3>الإعدادات</h3>
+      <div class="sx-hero"><label class="avpick" aria-label="صورتي"><span class="avt xl ${avCls(myWho())}"></span><span class="cam">${SXI.cam}</span><input id="s-avatar" type="file" accept="image/*" hidden></label>
+        <div class="sx-nm">${esc(myName())}</div>
+        <button class="sx-edit" data-act="sx-nm">${SXI.edit} تعديل الاسم</button>
+        <div class="sx-nmbox ${sh.editNm ? "on" : ""}"><input data-keep="s-name" id="s-name" type="text" maxlength="30" value="${esc(nmv)}" placeholder="${esc(LANG === "fr" ? FR_NAMES[myWho()] : WHO[myWho()].name)}"><button class="btn" data-act="name-save">حفظ</button></div></div>
+      <div class="sx-grp">${ROWS.map(([k, ico, bg, t, sm]) => `<button class="sx-row" data-act="set-page" data-v="${k}"><span class="sx-ic" style="background:${bg}">${ico || bmSpan("mini")}</span><span class="tx"><b>${t}</b><small>${sm}</small></span><span class="sx-ch">${ic("chev", 18)}</span></button>`).join("")}</div>
       <button class="btn danger" data-act="lock">${ic("lock", 18)} تسجيل الخروج</button>
-
-      <div class="muted small" style="text-align:center;margin-top:10px">نسخة التطبيق ${APP_V} · الخدمة ${esc(S.swv || "؟")}</div>`;
+      <div class="muted small" style="text-align:center;margin-top:10px">نسخة التطبيق ${APP_V} · الخدمة ${esc(S.swv || "؟")}</div></div>`;
     }
   }
   return `<div class="ov" data-act="ov"><div class="sheet"><div class="sbar"><button class="sback" data-act="${sh.type === "crop" ? "crop-cancel" : sh.type === "settings" && sh.page ? "set-page" : "ov-close"}" data-v="" aria-label="back">${ic("chev", 20)}</button></div><div class="grab"></div>${inner}</div></div>`;
@@ -4099,7 +4161,8 @@ async function onClick(e) {
     case "cap-open": return openCapsule(id);
     case "cap-del": return deleteCapsule(id);
 
-    case "set-page": if (S.sheet && S.sheet.type === "settings") { S.sheet.page = v || null; render(true); } break;
+    case "sx-nm": if (S.sheet) { S.sheet.editNm = !S.sheet.editNm; const bx = root.querySelector(".sx-nmbox"); if (bx) { bx.classList.toggle("on", S.sheet.editNm); const i = bx.querySelector("input"); if (S.sheet.editNm && i) i.focus(); } } break;
+    case "set-page": if (S.sheet && S.sheet.type === "settings") { S.sheet.page = v || null; S.sheet.editNm = false; render(true); const shs = root.querySelector(".sheet"); if (shs) shs.scrollTop = 0; } break;
     case "settings": S.sheet = { type: "settings" }; loadFonts([...AR_FONTS, ...FR_FONTS]); render(true); break;
     case "pref": { const g = el.parentNode; if (g) g.querySelectorAll(".opt").forEach((x) => x.classList.toggle("on", x === el)); return setPref(el.dataset.k, v); }
     case "pref-n": { const k = el.dataset.k; if (k in P.n) { P.n[k] = !P.n[k]; savePrefs(); flip(el); } break; }
@@ -4371,9 +4434,20 @@ async function saveCode() {
     toast("تغيّر الكود ✓ استعمله لما تسجل دخول من جديد");
   } catch { toast("صار خطأ، جرب مرة تانية"); }
 }
+function sxBimo() {
+  const c = Pet.cols(P.petCol);
+  document.querySelectorAll(".bm[data-bm]").forEach((el) => { el.style.setProperty("--pc1", c[0]); el.style.setProperty("--pc2", c[1]); el.style.setProperty("--pcd", c[2]); el.dataset.acc = P.petAcc || "none"; });
+}
+function sxPaint() {
+  const el = document.getElementById("sx-cm"); if (!el) return;
+  let bg = "";
+  if (P.chatBg === "photo") { const u = loadJSON(chatPhotoKey(), ""); if (u) bg = `linear-gradient(rgba(10,6,20,.28), rgba(10,6,20,.28)), url("${u}")`; }
+  else bg = CHAT_BGS[P.chatBg] || "";
+  el.style.backgroundImage = bg; el.style.backgroundSize = P.chatBg === "hearts" ? "90px 90px" : P.chatBg === "photo" ? "cover" : "auto"; el.style.backgroundPosition = "center";
+}
 function setPref(k, v) {
   if (k === "fz" || k === "lead" || k === "vol") v = +v;
-  if (k === "petCol" || k === "petAcc" || k === "petTalk") { P[k] = v; savePrefs(); Pet.look(); if (k === "petTalk" && v !== "mute") setTimeout(() => Pet.react("newcap"), 200); return; }
+  if (k === "petCol" || k === "petAcc" || k === "petTalk") { P[k] = v; savePrefs(); Pet.look(); sxBimo(); if (k === "petTalk" && v !== "mute") setTimeout(() => Pet.react("newcap"), 200); return; }
   if (!(k in P) || k === "n" || k === "pet") return;
   P[k] = v; applyPrefs(); savePrefs();
   if (k === "lang") FR_RX = null;
